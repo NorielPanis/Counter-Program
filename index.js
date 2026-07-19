@@ -1,5 +1,10 @@
 // COUNTER PROGRAM
 
+window.prompt("Hello user! Welcome to a Web Counter Program");
+let username = window.prompt("What is your name user?");
+
+console.log(username);
+
 const decreaseButton = document.getElementById("DecreaseButton");
 const resetButton = document.getElementById("ResetButton");
 const increaseButton = document.getElementById("IncreaseButton");

@@ -1,4 +1,28 @@
+body{
+    background-image: url(img/bg.png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#main-cont{
+    position: relative;
+    top: 20vh;
+    left: 24.5vw;
+    background-color: rgb(26, 38, 57);
+    height: 55vh;
+    width: 50vw;
+    border-radius: 20px;
+}
+p{
+    position: absolute;
+    top: 6vh;
+    left: 25vw;
+    color: white;
+    font-size: 2em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 #CountLabel{
+    color: white;
     display: block;
     text-align: center;
     font-size: 10em;
@@ -9,13 +33,23 @@
 }
 .Buttons{
     padding: 10px 20px;
-    font-size: 1.5em;
+    font-size: 2em;
     color: white;
-    background-color: hsl(214, 100%, 74%);
-    border-radius: 5px;
+    border-radius: 15px;
     cursor: pointer;
-    transition: background-color 0.25s; 
+    transition: opacity 0.2 ease; 
 }
 .Buttons:hover{
-    background-color: hsl(214, 100%, 56%);
+    opacity: 0.8;
+}
+#DecreaseButton{
+    background-color: rgb(207, 121, 114);
+}
+
+#ResetButton{
+    background-color: rgb(226, 228, 236);
+    color: gray;
+}
+#IncreaseButton{
+    background-color: rgb(59, 89, 67);
 }
